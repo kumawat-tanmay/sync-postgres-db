@@ -1,0 +1,9 @@
+[2026-12-19T06:34:27.547Z] 
+db-sync — PostgreSQL database sync
+[2026-12-19T06:34:27.549Z] run id 20261219-063427   retries 3 (delay 20s, doubling)   verify counts
+[2026-12-19T06:34:27.550Z]   source : postgresql://postgres-wabotix:*****@srv-captain--wabotix-db:5432/wabotix
+[2026-12-19T06:34:27.551Z]   target : postgresql://postgres:*****@191.215.52.111:5432/postgres
+[2026-12-19T06:34:27.551Z] 
+▶ Locating PostgreSQL client tools
+[2026-12-19T06:34:27.579Z] 
+✗ pg_dump/pg_restore/psql not found. Install the PostgreSQL client tools or pass --pg-bin <dir>.

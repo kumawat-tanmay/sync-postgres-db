@@ -1,0 +1,6 @@
+.env
+.env.*
+work/
+node_modules/
+.git/
+*.log

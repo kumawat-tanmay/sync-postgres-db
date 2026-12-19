@@ -1,0 +1,16 @@
+{
+  "name": "db-sync",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Safely copy one PostgreSQL database into another (backup → dump → restore to staging → verify → atomic swap). No dependencies.",
+  "type": "module",
+  "engines": { "node": ">=20.12" },
+  "bin": { "db-sync": "./sync.mjs" },
+  "scripts": {
+    "sync": "node sync.mjs",
+    "dry-run": "node sync.mjs --dry-run",
+    "dump": "node sync.mjs --dump-only",
+    "restore": "node sync.mjs --from-dump",
+    "help": "node sync.mjs --help"
+  }
+}
